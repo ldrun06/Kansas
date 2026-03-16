@@ -1,0 +1,1 @@
+This is a practice project that is not meant to be published nor profitted off of.
